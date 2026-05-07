@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="PictureHub/src/PictureHub.Api/PictureHub.Api.csproj" />
+  <Project Path="PictureHub/src/PictureHub.Domain/PictureHub.Domain.csproj" />
+  <Project Path="PictureHub/src/PictureHub.Infrastructure/PictureHub.Infrastructure.csproj" />
+  <Project Path="PictureHub/src/PictureHub.Worker/PictureHub.Worker.csproj" />
+</Solution>
